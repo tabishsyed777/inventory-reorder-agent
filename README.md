@@ -35,3 +35,47 @@ Unit tests cover tool prerequisites, recovery, step limits, model response
 handling, and policy decisions. Integration tests invoke the CLI in a
 subprocess and check the JSON report, invalid input, and missing API key.
 GitHub Actions runs both suites on Python 3.11, 3.12, and 3.13.
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["inventory-reorder-agent"]
+    root --> n0["inventory_reorder_agent/ (4 files): Project file"]
+    root --> n1["tests/ (3 files): Automated tests"]
+    root --> n2[".github/ (1 files): GitHub Actions workflows"]
+    root --> n3["examples/ (1 files): Example inputs"]
+    root --> ci[".github Workflows (CI)"]
+```
+
+## Project Overview
+
+| Attribute | Details |
+| --- | --- |
+| **Repository** | `inventory-reorder-agent` |
+| **Status** | Active repository |
+| **Files (tracked scope)** | 12 |
+| **Primary Languages** | Python (7) |
+| **Tests** | Included |
+| **CI / Workflows** | GitHub Actions |
+| **License** | Present (`LICENSE`) |
+
+## Repository Structure
+
+| Path | Type | Files | Purpose |
+| --- | --- | ---: | --- |
+| `.github/` | Directory | 1 | GitHub Actions workflows and templates |
+| `examples/` | Directory | 1 | Example inputs and usage demos |
+| `inventory_reorder_agent/` | Directory | 4 | Project directory |
+| `tests/` | Directory | 3 | Automated test suite |
+| `.gitignore` | File | 1 | Git ignore rules |
+| `LICENSE` | File | 1 | License terms |
+| `README.md` | File | 1 | Project documentation |
+
+## Quick Reference Commands
+
+| Task | Command |
+| --- | --- |
+| **Run tests** | `pytest` or `python3 -m unittest discover -s tests` |
